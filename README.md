@@ -29,6 +29,10 @@
 
 </div>
 
+<p align="center">
+  <img src="assets/screenshot.png" alt="T-Desk Viewer Android Arayüzü" width="280" />
+</p>
+
 > **Not:** Bu depo yalnızca resmi imzalı Android kurulum paketini (`.apk`) ve `SHA-256` doğrulama özetini barındırır.
 
 ---
