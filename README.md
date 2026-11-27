@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/logo.svg" alt="T-Desk Viewer Logo" width="96" height="96" />
+<img src="assets/logo.png" alt="T-Desk Viewer Logo" width="96" height="96" />
 
 <h1>T-Desk Viewer</h1>
 
