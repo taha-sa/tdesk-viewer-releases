@@ -77,6 +77,7 @@
 <br/>
 
 - **İlk Kurulum:** İndirdiğiniz `.apk` dosyasını açtığınızda Android izin isterse *"Bu kaynaktan uygulamalara izin ver"* seçeneğini onaylayın.
+- **Google Play Protect Uyarısı:** Uygulama Play Store dışında doğrudan imzalı APK olarak dağıtıldığı için kurulum sırasında Play Protect uyarısı çıkabilir; **Yine de yükle** seçeneğiyle (veya Play Store → Play Protect'i geçici kapatarak) kurulumu tamamlayabilirsiniz.
 - **Veri Kaybı Olmadan Güncelleme:** Tüm sürümler aynı resmi EAS anahtarıyla imzalanır; yeni sürümleri eski uygulamanın üzerine doğrudan kurabilirsiniz.
 
 ```powershell
